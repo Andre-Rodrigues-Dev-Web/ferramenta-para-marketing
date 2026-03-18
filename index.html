@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ferramenta para Marketing</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 19V5m0 14h16M8 15V9m4 6V7m4 8v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span class="brand-text">Marketing</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <button class="nav-item is-active" type="button" data-route="home">
+          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+          </svg>
+          <span class="nav-label">Início</span>
+        </button>
+        <button class="nav-item" type="button" data-route="analisador">
+          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 19V5m0 14h16M8 15V11m4 4V7m4 8V9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span class="nav-label">Analisador</span>
+        </button>
+        <button class="nav-item" type="button" data-route="youtube">
+          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M10 9.5v5l5-2.5-5-2.5z" fill="currentColor"></path>
+            <path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" fill="none" stroke="currentColor" stroke-width="2"></path>
+          </svg>
+          <span class="nav-label">YouTube</span>
+        </button>
+        <button class="nav-item" type="button" data-route="tiktok">
+          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M14 4v10.2a3.8 3.8 0 1 1-3-3.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M14 4c.8 2.6 3 4.5 6 4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+          <span class="nav-label">TikTok</span>
+        </button>
+        <button class="nav-item" type="button" data-route="instagram">
+          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4z" fill="none" stroke="currentColor" stroke-width="2"></path>
+            <path d="M12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z" fill="none" stroke="currentColor" stroke-width="2"></path>
+            <path d="M17.5 6.5h.01" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+          </svg>
+          <span class="nav-label">Instagram</span>
+        </button>
+        <button class="nav-item" type="button" data-route="facebook">
+          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M14 8h3V5h-3c-2.2 0-4 1.8-4 4v3H7v3h3v6h3v-6h3l1-3h-4V9c0-.6.4-1 1-1z" fill="currentColor"></path>
+          </svg>
+          <span class="nav-label">Facebook</span>
+        </button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-badge">Desktop</div>
+      </div>
+    </aside>
+    <main class="content">
+      <div class="content-header">
+        <div class="content-header-row">
+          <h1 id="page-title" class="page-title">Início</h1>
+          <div class="header-actions">
+            <button id="theme-toggle" class="icon-btn" type="button" title="Alternar tema" aria-label="Alternar tema">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 3v2m0 14v2M5 12H3m18 0h-2M6.3 6.3 4.9 4.9m14.2 14.2-1.4-1.4M17.7 6.3l1.4-1.4M4.9 19.1l1.4-1.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" fill="none" stroke="currentColor" stroke-width="2"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="page-root" class="page-root"></div>
+    </main>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

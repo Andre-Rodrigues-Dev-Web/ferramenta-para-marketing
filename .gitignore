@@ -1,0 +1,8 @@
+/node_modules
+/dist
+/.vscode
+/.env
+/.env.test
+/.env.production
+/.env.development
+/.env.staging
